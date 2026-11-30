@@ -1,5 +1,7 @@
 # Wispsy implementation plan
 
+The [Function Sequence consolidation](docs/function-sequence-consolidation.md) supersedes the package ownership and migration decisions in the historical composition foundation below. It includes required Hypnosis adoption and the approved 0.2.0 publication and retirement work.
+
 ## Cohesion Block B
 
 The [Hero homegrown training phase](docs/cohesion-block-b/hero-training.md)
