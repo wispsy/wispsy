@@ -1,5 +1,7 @@
 # Cohesion Block B implementation plan
 
+Current composition ownership follows the [Function Sequence consolidation](../function-sequence-consolidation.md). Hypnosis adopts Function Sequence and Hidden Moves 0.2.0; prior source/release manifests and delivery evidence below retain their recorded identities.
+
 Planning baseline: 19 November 2026. This is the complete architecture and work
 register for the first model/harness/world family and reusable terminal
 application composition. The [Cohesion Block B Project](https://github.com/orgs/wispsy/projects/28)

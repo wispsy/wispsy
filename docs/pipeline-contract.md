@@ -1,5 +1,7 @@
 # Linear pipeline contract
 
+Historical preview contract. The [Function Sequence consolidation](function-sequence-consolidation.md) supersedes package ownership and current installation guidance. Remaining consumer runtime adoption is deferred in [FS-FOLLOW-01](https://github.com/wispsy/wispsy/issues/57).
+
 Adopted 7 November 2026 from the installed text and lifecycle references.
 
 ## Package identities

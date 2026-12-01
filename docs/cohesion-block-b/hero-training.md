@@ -1,5 +1,7 @@
 # Hero: homegrown model and training implementation plan
 
+Current composition ownership follows the [Function Sequence consolidation](../function-sequence-consolidation.md). Hypnosis adopts Function Sequence and Hidden Moves 0.2.0; prior source/release manifests and delivery evidence below retain their recorded identities.
+
 Selected on 20 November 2026. This chapter extends Cohesion Block B with Hero,
 her Hero Coding specialization, Engl, explicit dataset-source review and an
 end-to-end homegrown training milestone. It adopts the supplied curriculum,

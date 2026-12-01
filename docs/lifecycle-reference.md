@@ -1,5 +1,7 @@
 # Optional lifecycle reference
 
+Historical preview contract. The [Function Sequence consolidation](function-sequence-consolidation.md) supersedes package ownership and current installation guidance. Remaining consumer runtime adoption is deferred in [FS-FOLLOW-01](https://github.com/wispsy/wispsy/issues/57).
+
 Python 3.14+ is required for func_seq. The ordinary reference and Hidden Moves
 workflow profile remain Python 3.11+. Install this profile explicitly:
 

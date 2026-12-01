@@ -1,5 +1,7 @@
 # Selected composition profiles
 
+Historical preview contract. The [Function Sequence consolidation](function-sequence-consolidation.md) supersedes package ownership and current installation guidance. Remaining consumer runtime adoption is deferred in [FS-FOLLOW-01](https://github.com/wispsy/wispsy/issues/57).
+
 The exact source requirements live in pyproject.toml and uv.lock. Every installed
 wheel/source qualification prints its artifact SHA-256 plus the actual Python,
 OS, package versions and direct source revisions. CI logs are the qualification
