@@ -117,7 +117,7 @@ def render(data):
         refresh = data["selected_refresh"]
         lines[4:4] = [f"Composition entries refreshed **{refresh['observed_at']}**: "
                       + ", ".join(refresh['distributions'])
-                      + ". Other entries retain the original observation date. Retired composition offerings are omitted.", ""]
+                      + ". Other entries retain the original observation date. Superseded composition offerings are omitted; [retirement is tracked separately](https://github.com/wispsy/wispsy/issues/55).", ""]
     for record in data["packages"]:
         current = record["published"]
         pypi = f"[{current['version']}]({current['url']})" if current else "Unpublished"
