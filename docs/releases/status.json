@@ -961,39 +961,40 @@
       "repository": "wispsy/hypnosis",
       "directory": "",
       "distribution": "hypnosis",
-      "main_version": "0.1.0a1",
-      "main_sha": "60fcadd0d86ff1863dbdfca0da8b05be55744d58",
+      "main_version": "0.2.0",
+      "main_sha": "e083c6a7e0255d9073b58633b9e65307ef7a9d28",
       "default_branch": "main",
       "requires_python": ">=3.14",
-      "source_url": "https://github.com/wispsy/hypnosis/tree/60fcadd0d86ff1863dbdfca0da8b05be55744d58",
+      "source_url": "https://github.com/wispsy/hypnosis/tree/e083c6a7e0255d9073b58633b9e65307ef7a9d28",
       "published": {
-        "version": "0.1.0a1",
+        "version": "0.2.0",
         "requires_python": ">=3.14",
-        "url": "https://pypi.org/project/hypnosis/0.1.0a1/",
+        "url": "https://pypi.org/project/hypnosis/0.2.0/",
         "files": [
           {
-            "filename": "hypnosis-0.1.0a1-py3-none-any.whl",
-            "sha256": "58c7e99c65cc2d73ff475fbe19abd11d2363d4e9c4ba886d9904fe08947f5eb9",
-            "uploaded": "2026-11-24T22:40:25.239744Z",
+            "filename": "hypnosis-0.2.0-py3-none-any.whl",
+            "sha256": "5d5c4f745fc8c045d9f48404f98ee5772fdfc3e796dd406666d3e2a3aaccace1",
+            "uploaded": "2026-12-01T00:41:45.780866Z",
             "yanked": false
           },
           {
-            "filename": "hypnosis-0.1.0a1.tar.gz",
-            "sha256": "b7058404f60187e4179862c5b760c91ad15eedd9d57c5778155f70323489b109",
-            "uploaded": "2026-11-24T22:40:26.705383Z",
+            "filename": "hypnosis-0.2.0.tar.gz",
+            "sha256": "75f8a1aa731796777ece69921b08bae3639fcc44770cb272b085e9061ec380a9",
+            "uploaded": "2026-12-01T00:41:47.214122Z",
             "yanked": false
           }
         ]
       },
       "status": "current",
       "comparison": {
-        "tag": "v0.1.0a1",
-        "sha": "60fcadd0d86ff1863dbdfca0da8b05be55744d58",
+        "tag": "v0.2.0",
+        "sha": "e083c6a7e0255d9073b58633b9e65307ef7a9d28",
         "ahead": 0,
         "paths": [],
         "truncated": false,
-        "url": "https://github.com/wispsy/hypnosis/compare/v0.1.0a1...main"
-      }
+        "url": "https://github.com/wispsy/hypnosis/compare/v0.2.0...main"
+      },
+      "observed_at": "2026-12-01T00:46:02+00:00"
     },
     {
       "repository": "wispsy/immunity",
@@ -2206,14 +2207,15 @@
     }
   ],
   "selected_refresh": {
-    "observed_at": "2026-12-01T00:22:51+00:00",
+    "observed_at": "2026-12-01T00:46:02+00:00",
     "distributions": [
       "function-sequence",
       "hidden-moves",
       "hidden-moves-github-projects",
       "hidden-moves-mcp",
       "hidden-moves-openai",
-      "hidden-moves-workspace"
+      "hidden-moves-workspace",
+      "hypnosis"
     ]
   }
 }

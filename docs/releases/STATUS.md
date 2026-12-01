@@ -2,7 +2,7 @@
 
 Observed **2026-11-24T23:36:10+00:00**. This is a snapshot, not a live service.
 
-Composition entries refreshed **2026-12-01T00:22:51+00:00**: function-sequence, hidden-moves, hidden-moves-github-projects, hidden-moves-mcp, hidden-moves-openai, hidden-moves-workspace. Other entries retain the original observation date. Superseded composition offerings are omitted; [retirement is tracked separately](https://github.com/wispsy/wispsy/issues/55).
+Composition entries refreshed **2026-12-01T00:46:02+00:00**: function-sequence, hidden-moves, hidden-moves-github-projects, hidden-moves-mcp, hidden-moves-openai, hidden-moves-workspace, hypnosis. Other entries retain the original observation date. Superseded composition offerings are omitted; [retirement is tracked separately](https://github.com/wispsy/wispsy/issues/55).
 
 [Wispsy Releases](https://github.com/orgs/wispsy/projects/31) owns publication, dependency adoption and release housekeeping.
 
@@ -36,7 +36,7 @@ PyPI versions identify downloadable artifacts. A version in `pyproject.toml` on 
 | `hidden-moves-mcp` | [0.2.0](https://pypi.org/project/hidden-moves-mcp/0.2.0/) | [0.2.0](https://github.com/wispsy/hidden-moves/tree/28d81a6b1fb8d2a95d57592d3174291d916ee090/packages/hidden-moves-mcp) | [current](https://github.com/wispsy/hidden-moves/compare/v0.2.0-mcp...main) |
 | `hidden-moves-openai` | [0.2.0](https://pypi.org/project/hidden-moves-openai/0.2.0/) | [0.2.0](https://github.com/wispsy/hidden-moves/tree/28d81a6b1fb8d2a95d57592d3174291d916ee090/packages/hidden-moves-openai) | [current](https://github.com/wispsy/hidden-moves/compare/v0.2.0-openai...main) |
 | `hidden-moves-workspace` | [0.2.0](https://pypi.org/project/hidden-moves-workspace/0.2.0/) | [0.2.0](https://github.com/wispsy/hidden-moves/tree/28d81a6b1fb8d2a95d57592d3174291d916ee090/packages/hidden-moves-workspace) | [current](https://github.com/wispsy/hidden-moves/compare/v0.2.0-workspace...main) |
-| `hypnosis` | [0.1.0a1](https://pypi.org/project/hypnosis/0.1.0a1/) | [0.1.0a1](https://github.com/wispsy/hypnosis/tree/60fcadd0d86ff1863dbdfca0da8b05be55744d58) | [current](https://github.com/wispsy/hypnosis/compare/v0.1.0a1...main) |
+| `hypnosis` | [0.2.0](https://pypi.org/project/hypnosis/0.2.0/) | [0.2.0](https://github.com/wispsy/hypnosis/tree/e083c6a7e0255d9073b58633b9e65307ef7a9d28) | [current](https://github.com/wispsy/hypnosis/compare/v0.2.0...main) |
 | `immunity` | [0.1.0](https://pypi.org/project/immunity/0.1.0/) | [0.1.0](https://github.com/wispsy/immunity/tree/27f307844e44b82261c5806cfcde293c321c472f) | [source/metadata ahead; qualification required](https://github.com/wispsy/immunity/compare/v0.1.0...main) |
 | `JavaScript-Fetch-API` | [0.2.0](https://pypi.org/project/JavaScript-Fetch-API/0.2.0/) | [0.2.0](https://github.com/wispsy/JavaScript-Fetch-API/tree/c68b2d7273348b07fa5ae330d22d1fa85a0b3ff4) | [source/metadata ahead; qualification required](https://github.com/wispsy/JavaScript-Fetch-API/compare/v0.2.0...main) |
 | `JavaScript-JSON` | [0.1.0](https://pypi.org/project/JavaScript-JSON/0.1.0/) | [0.1.0](https://github.com/wispsy/JavaScript-JSON/tree/87201389b947f75edef4f1039e0e8d1baaa60360) | [source/metadata ahead; qualification required](https://github.com/wispsy/JavaScript-JSON/compare/v0.1.0...main) |
