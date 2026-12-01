@@ -14,23 +14,23 @@ Read the [implementation plan](IMPLEMENTATION_PLAN.md) and
 [Wispsy Composition Project](https://github.com/orgs/wispsy/projects/23) for
 architecture, acceptance criteria and dependencies.
 
-The references demonstrate reusable capability groups, strict JSON pipes,
-Python/shell workflow equivalence and optional durable execution. Independent
-[moveset](https://github.com/wispsy/moveset) and
-[scriptty](https://github.com/wispsy/scriptty) packages provide linear pipelines,
-passive documents, commands and an optional Carets frontend. The
-[Peaches contract](docs/peaches-contract.md) selects an independent
-[text workbench application](https://github.com/wispsy/peaches) using these surfaces.
+[Function Sequence](https://github.com/wispsy/function-sequence) owns independent
+pipelines, passive JSON/TOML documents, sequential execution and recovery.
+[Hidden Moves](https://github.com/wispsy/hidden-moves) supplies explicit selected
+capabilities and optional composition adapters. Both support Python 3.11+;
+Function Sequence's optional Carets frontend requires Python 3.14+.
+[Hypnosis](https://github.com/wispsy/hypnosis) is the first adopter of their 0.2.0
+release line. See the [consolidation contract](docs/function-sequence-consolidation.md).
 
-The base package supports Python 3.11+ with no runtime dependencies. Optional
-func_seq and family integration require Python 3.14+. The `0.1.0a1` preview
-provides the executable references and explicit optional profiles below, using
-published dependencies. Contracts may evolve during the preview.
+The Wispsy base preview remains `0.1.0a1`, Python 3.11+, with no runtime dependencies.
+Its older optional runtime profiles and Peaches adoption are deferred in
+[FS-FOLLOW-01](https://github.com/wispsy/wispsy/issues/57). Those profiles retain
+retired dependency requirements and are not qualified against the new release line.
+CI qualifies the base package and inventory; historical optional-profile jobs
+remain deferred with that task. The base reference remains independently installable:
 
 ```sh
 python -m pip install "wispsy==0.1.0a1"
-# Optional Python 3.14+ model/world/terminal composition:
-python -m pip install "wispsy[family]==0.1.0a1"
 ```
 
 For development from this checkout:
@@ -38,8 +38,6 @@ For development from this checkout:
 ```sh
 uv sync --locked
 uv run wispsy-reference ' Hello   WORLD '
-uv sync --locked --extra workflow
-uv run python -c 'from wispsy.integration import run_catalog; print(run_catalog(" Hello WORLD "))'
 uv build --out-dir dist
 python scripts/check_distribution.py dist
 ```
@@ -48,14 +46,15 @@ The [reference workflow guide](docs/reference-workflow.md) demonstrates the same
 functions through Python, selected catalog calls and actual shell pipes, and
 explains how to reproduce isolated wheel/source qualification.
 
-The optional [lifecycle reference](docs/lifecycle-reference.md) connects those
-calls to func_seq on Python 3.14+, with durable pause/resume and explicit recovery.
+The historical [lifecycle reference](docs/lifecycle-reference.md) records the
+prior preview. Current composition and recovery contracts belong to Function Sequence.
 
 The [table reference](docs/tabular-reference.md) preserves typed rows through
 Headless Spreadsheets and detached Markdown presentation. The
 [profile qualification](docs/profile-qualification.md) records dependency direction,
 limits and installed cross-platform evidence. `wispsy.composition.text_workflow_document`
-supplies the same reference as passive schema-1 data for Scriptty hosts.
+retains the prior passive schema-1 data. Function Sequence explicitly decodes that
+data; adoption by the Wispsy runtime remains deferred.
 
 
 [Cohesion Block B](docs/cohesion-block-b/IMPLEMENTATION_PLAN.md) develops
@@ -87,7 +86,8 @@ measurements are published separately.
 
 The selected Hypnosis/Carets application family has a separate [qualification profile](docs/cohesion-block-b/application-qualification.md), preserving historical terminal/world and Hero source pins.
 
-Current index qualification uses the `release-*.json` manifests in
+Historical preview qualification uses the `release-*.json` manifests in
 `docs/cohesion-block-b/`. Original source-pinned manifests remain historical
-records. Current release profiles select index versions, including Paracosm.
+records. Those recorded release profiles retain their original index versions, including Paracosm;
+they are not current consolidation qualification.
 See [release qualification](docs/releases/QUALIFICATION.md) for the publication gate.

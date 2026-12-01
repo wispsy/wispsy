@@ -1,5 +1,7 @@
 # Peaches text workbench
 
+Historical preview contract. The [Function Sequence consolidation](function-sequence-consolidation.md) supersedes package ownership and current installation guidance. Remaining consumer runtime adoption is deferred in [FS-FOLLOW-01](https://github.com/wispsy/wispsy/issues/57).
+
 Adopted from the installed pipeline, scripting, terminal and table references on
 7 November 2026. Repository/distribution/import identity is
 [`wispsy/peaches`](https://github.com/wispsy/peaches), `peaches`, `peaches`.

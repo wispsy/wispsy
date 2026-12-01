@@ -15,7 +15,7 @@ from urllib.request import urlopen
 
 SUBPACKAGES = {
     "pretty-notebook": ["packages/pnbp-transition"],
-    "hidden_moves": [f"packages/hidden-moves-{name}" for name in ("mcp", "openai", "github-projects", "workspace")],
+    "hidden-moves": [f"packages/hidden-moves-{name}" for name in ("mcp", "openai", "github-projects", "workspace")],
 }
 PROJECT = "https://github.com/orgs/wispsy/projects/31"
 
@@ -86,7 +86,7 @@ def inspect_repository(repository):
                   "source_url": f"https://github.com/{repo}/tree/{commit}" + (f"/{directory}" if directory else ""),
                   "published": current, "status": "unpublished", "comparison": None}
         if current:
-            tags = [f"v{current['version']}-{project['name'].removeprefix('hidden-moves-')}"] if directory and repo.endswith("/hidden_moves") else [f"v{current['version']}"]
+            tags = [f"v{current['version']}-{project['name'].removeprefix('hidden-moves-')}"] if directory and repo.endswith("/hidden-moves") else [f"v{current['version']}"]
             record["status"] = "published; source tag unverified"
             for tag in tags:
                 comparison = gh("api", f"repos/{repo}/compare/{tag}...{commit}")
@@ -113,6 +113,11 @@ def render(data):
              "PyPI versions identify downloadable artifacts. A version in `pyproject.toml` on `main` is a development label and does not prove publication.",
              "`current` means the recorded source comparison is empty; it does not certify every optional platform/profile. Source-tag comparisons aid review; PyPI SHA256 digests identify the actual published files.", "",
              "| Distribution | PyPI | Main label | Published source vs main |", "| --- | --- | --- | --- |"]
+    if data.get("selected_refresh"):
+        refresh = data["selected_refresh"]
+        lines[4:4] = [f"Composition entries refreshed **{refresh['observed_at']}**: "
+                      + ", ".join(refresh['distributions'])
+                      + ". Other entries retain the original observation date. Superseded composition offerings are omitted; [retirement is tracked separately](https://github.com/wispsy/wispsy/issues/55).", ""]
     for record in data["packages"]:
         current = record["published"]
         pypi = f"[{current['version']}]({current['url']})" if current else "Unpublished"
