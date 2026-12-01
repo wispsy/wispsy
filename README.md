@@ -26,7 +26,8 @@ The Wispsy base preview remains `0.1.0a1`, Python 3.11+, with no runtime depende
 Its older optional runtime profiles and Peaches adoption are deferred in
 [FS-FOLLOW-01](https://github.com/wispsy/wispsy/issues/57). Those profiles retain
 retired dependency requirements and are not qualified against the new release line.
-The base reference remains independently installable:
+CI qualifies the base package and inventory; historical optional-profile jobs
+remain deferred with that task. The base reference remains independently installable:
 
 ```sh
 python -m pip install "wispsy==0.1.0a1"
