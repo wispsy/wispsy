@@ -42,7 +42,8 @@ jobs:
       - name: Build and inspect distributions
         run: |
           python -m pip install uv
-          uv build --out-dir dist
+          python -m pip --isolated install --only-binary=:all: --require-hashes -r .ci/bootstrap.txt
+          ev build --backend declared --dist dist
           python scripts/check_distribution.py dist
           python scripts/check_release.py dist --tag v0.1.0a1
       - name: Qualify installed wheel and source profiles
