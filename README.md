@@ -1,4 +1,13 @@
-# Wispsy
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/wispsy/main/docs/assets/wispsy-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>wispsy</h1>
+      <a href="https://pypi.org/project/wispsy/"><img src="https://img.shields.io/pypi/v/wispsy" alt="PyPI" /></a>
+      <a href="https://pypi.org/project/wispsy/"><img src="https://img.shields.io/pypi/pyversions/wispsy" alt="Supported Python versions" /></a>
+    </td>
+  </tr>
+</table>
 
 Independent Python tools, composed through explicit capability and data contracts.
 
@@ -22,6 +31,8 @@ Function Sequence's optional Carets frontend requires Python 3.14+.
 [Hypnosis](https://github.com/wispsy/hypnosis) is the first adopter of their 0.2.0
 release line. See the [consolidation contract](docs/function-sequence-consolidation.md).
 
+## Quickstart
+
 The Wispsy base preview remains `0.1.0a1`, Python 3.11+, with no runtime dependencies.
 Its older optional runtime profiles and Peaches adoption are deferred in
 [FS-FOLLOW-01](https://github.com/wispsy/wispsy/issues/57). Those profiles retain
@@ -31,6 +42,7 @@ remain deferred with that task. The base reference remains independently install
 
 ```sh
 python -m pip install "wispsy==0.1.0a1"
+wispsy-reference ' Hello   WORLD '
 ```
 
 For development from this checkout:
@@ -38,7 +50,7 @@ For development from this checkout:
 ```sh
 uv sync --locked
 uv run wispsy-reference ' Hello   WORLD '
-uv build --out-dir dist
+uvx --from "evok==0.8.0" ev build --backend declared --dist dist
 python scripts/check_distribution.py dist
 ```
 
