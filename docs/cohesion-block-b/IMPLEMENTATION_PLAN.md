@@ -1507,6 +1507,41 @@ with changed-data identity, optimizer reset, parent immutability and preserved
 general/coding cohort tests. The new material snapshot and additional finite
 runtime remain a future selection; this session does not start another window.
 
+## Permanent Ubuntu training host and Hero Nano session 03
+
+[HERO-HOST-01](https://github.com/wispsy/wispsy/issues/62) owns the permanent Linux
+training identity, immutable runtime, private storage, recoverable service and
+operator evidence. The CPU and I/O weights preserve scheduling priority for
+other services. The Windows CI guest and native Ubuntu runner share the host
+with the training slice. Runner enrollment and model training have separate
+execution identities. Administrators and host-level privileges remain part of
+the trust boundary.
+
+[HERO-SESSION-03](https://github.com/wispsy/hypnosis/issues/67) authorizes the
+existing balanced-v2 corpus and Nano family for one ten-hour session. The
+session continues Hero with the retained native optimizer and sampling order.
+Hero Coding specializes from a new Hero artifact with a separate optimizer.
+The planned split is six hours, three and a half hours, and thirty minutes for
+evaluation, collection and backup staging. Fixed general and coding cohorts
+give directly comparable held-out measurements against session 02.
+[HERO-SOURCE-03](https://github.com/wispsy/hypnosis/issues/42) retains the later
+source and adaptation selections.
+
+The deployed profile uses a checksum-locked CPython 3.14.7 environment built
+from the reviewed Hypnosis, Thoughtform and Thoughtformula revisions. The
+private host records exact software, checkpoint and corpus identities. Systemd
+supervises the sacrificial recovery before the real experiment. Qualification
+validates a previously committed optimizer boundary after process failure,
+then opens the resulting artifacts in a separate process. Publication is
+limited to engineering and aggregate experiment records.
+
+Hosted qualification recovered the verified Hero step 4,250 after a deliberate
+process termination and advanced the resumed optimizer. Both qualification
+candidates reopened in a separate process. The real session entered its Hero
+phase on December 16 at 18:51 PST, with the original ten-hour deadline on
+December 17 at 04:51 PST. Both CI runner registrations remained online.
+The live session and final measurements are tracked by HERO-SESSION-03.
+
 ## Application and component-library completion, 2026-11-22
 
 This selected session completes Hypnosis' reusable application path and the
