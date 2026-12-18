@@ -1542,6 +1542,44 @@ phase on December 16 at 18:51 PST, with the original ten-hour deadline on
 December 17 at 04:51 PST. Both CI runner registrations remained online.
 The live session and final measurements are tracked by HERO-SESSION-03.
 
+## Hero Nano convergence and shared host qualification
+
+[HERO-SESSION-04](https://github.com/wispsy/hypnosis/issues/74) ended inside
+its original ten-hour budget. The independent audit reopened both final
+native checkpoints, prior checkpoints and staged backups. It reproduced
+the fixed training and held-out curves for both trajectories. The best
+primary validation scores occurred at Hero step 45,726 and Hero Coding step
+18,314. The [aggregate report](https://github.com/wispsy/hypnosis/pull/81)
+records denominators, the general-language regression in Hero Coding, and
+all measured checkpoints through the final boundary.
+
+[HERO-SESSION-05](https://github.com/wispsy/hypnosis/issues/79) starts from
+those two earlier native checkpoints. The existing supervised runtime
+persists the original December 18 18:45:02 UTC start and December 19
+04:45:02 UTC deadline. It reopens the first durable checkpoint separately.
+The exact continuation keeps both model lineages and the frozen numerical
+identities. The earlier and final candidates remain available.
+
+[HYP-HOST-02](https://github.com/wispsy/hypnosis/issues/80) tracks the real
+Ubuntu and Windows qualification overlap. Both runners completed their
+installed-artifact jobs. The training process recovered twice from
+retained job boundaries during elevated disk pressure and resumed
+advancing at its prequalification rate. The effective host cgroup
+boundary gives training CPU and I/O weights of 10. The service retains
+its 1.25-CPU ceiling and 2 GiB memory cap. Keep the issue open until
+phase estimates and remaining sampling limitations are recorded.
+
+[HYP-OBSERVE-01](https://github.com/wispsy/hypnosis/issues/78) owns durable
+read-only training observations. [HERO-EVAL-02](https://github.com/wispsy/hypnosis/issues/75)
+owns the authored evaluation cohorts, with generated functional code
+execution deferred to an independently qualified execution boundary.
+
+If further exact continuation fails to improve the validation-selected
+candidates, prioritize an explicitly approved curriculum warm start
+with frozen token IDs and a fresh optimizer ([HERO-SOURCE-04](https://github.com/wispsy/hypnosis/issues/76)).
+Keep fixed general and coding denominators for comparison. Measure compute
+and memory before choosing a new scale ([HERO-SCALE-01](https://github.com/wispsy/hypnosis/issues/77)).
+
 ## Application and component-library completion, 2026-11-22
 
 This selected session completes Hypnosis' reusable application path and the
