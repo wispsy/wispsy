@@ -670,6 +670,88 @@
         "HYP-APP-03",
         "CARET-FOCUS-02"
       ]
+    },
+    {
+      "task": "HERO-HOST-01",
+      "repository": "wispsy/wispsy",
+      "issue": "https://github.com/wispsy/wispsy/issues/62",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-SESSION-02"
+      ]
+    },
+    {
+      "task": "HERO-SESSION-03",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/67",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-HOST-01"
+      ]
+    },
+    {
+      "task": "HERO-SESSION-04",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/74",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-SESSION-03"
+      ]
+    },
+    {
+      "task": "HERO-SESSION-05",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/79",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-SESSION-04"
+      ]
+    },
+    {
+      "task": "HYP-HOST-02",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/80",
+      "phase": "Qualification",
+      "depends_on": [
+        "HERO-HOST-01",
+        "HERO-SESSION-05"
+      ]
+    },
+    {
+      "task": "HYP-OBSERVE-01",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/78",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-HOST-01"
+      ]
+    },
+    {
+      "task": "HERO-EVAL-02",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/75",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-SESSION-02"
+      ]
+    },
+    {
+      "task": "HERO-SOURCE-04",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/76",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-SESSION-03"
+      ]
+    },
+    {
+      "task": "HERO-SCALE-01",
+      "repository": "wispsy/hypnosis",
+      "issue": "https://github.com/wispsy/hypnosis/issues/77",
+      "phase": "Training",
+      "depends_on": [
+        "HERO-SESSION-03"
+      ]
     }
   ]
 }
