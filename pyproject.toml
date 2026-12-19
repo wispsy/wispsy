@@ -1,6 +1,6 @@
 [project]
 name = "wispsy"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Executable references for explicit Python capability composition."
 keywords = ["python-ecosystem", "reference-implementations"]
 readme = "README.md"
