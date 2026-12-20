@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import sys
 
-from func_seq import ScriptError
+from function_sequence import ScriptError
 from hidden_moves import Moves, MoveSet
 from hidden_moves.adapters import CapabilityCatalog
 

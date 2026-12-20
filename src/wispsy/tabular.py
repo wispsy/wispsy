@@ -6,16 +6,15 @@ if sys.version_info < (3, 14):
     raise ImportError("The Wispsy table reference requires Python 3.14 or newer")
 
 from headless_spreadsheets import SourceColumn, Table, TableSource
-from moveset import Input, Pipeline, Ref, Step
+from function_sequence import Input, Pipeline, Ref, Step
 
-from .integration import build_catalog
+from .workflow import RESOLVER_VERSION, resolver
 
 COLUMNS = (
     SourceColumn("text", "Text", "text", nullable=False, searchable=True),
     SourceColumn("words", "Words", "integer", nullable=False),
     SourceColumn("characters", "Characters", "integer", nullable=False),
 )
-CATALOG_VERSION = "wispsy-text-v1"
 
 
 def normalization_pipeline(count: int) -> Pipeline:
@@ -33,7 +32,7 @@ def normalize_table(texts: list[str]) -> Table:
     """Run explicit mappings, then preserve string/integer report cells in a Table."""
     if type(texts) is not list:
         raise ValueError("Texts must be a list")
-    bound = normalization_pipeline(len(texts)).bind(build_catalog(), catalog_version=CATALOG_VERSION)
+    bound = normalization_pipeline(len(texts)).bind(resolver, resolver_version=RESOLVER_VERSION)
     result = bound.run({"texts": texts})
     return Table.from_records(result.outputs["rows"], columns=("text", "words", "characters"))
 

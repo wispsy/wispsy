@@ -50,7 +50,7 @@ def main():
             python = environment / ('Scripts/python.exe' if sys.platform == 'win32' else 'bin/python')
             subprocess.run(['uv', 'pip', 'install', '--python', str(python), str(artifact) + '[family]'], check=True, cwd=outside)
             subprocess.run([str(python), '-I', '-m', 'unittest', 'discover', '-s', str(ROOT / 'family_tests'), '-v'], check=True, cwd=outside)
-            manifest = ROOT / 'docs/cohesion-block-b/release-sources-v1.json'
+            manifest = ROOT / 'docs/cohesion-block-b/release-sources-v2.json'
             result = subprocess.run([str(python), '-I', '-c', RECEIPT, str(manifest)], check=True, cwd=outside,
                                     capture_output=True, text=True)
             installed = json.loads(result.stdout)

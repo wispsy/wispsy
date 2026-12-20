@@ -11,8 +11,8 @@ from qualify_family import RECEIPT
 ROOT=Path(__file__).resolve().parents[1]
 
 
-def qualify(directory, *, manifest_name="release-hero-sources-v1.json", test_folder="hero_tests",
-            receipt_name="hero-qualification.json", schema="hero-homegrown-sources/1", hypnosis_extras="training",
+def qualify(directory, *, manifest_name="release-hero-sources-v3.json", test_folder="hero_tests",
+            receipt_name="hero-qualification.json", schema="hero-homegrown-sources/3", hypnosis_extras="training",
             claim="installed composition and tiny learning fixtures only"):
     if sys.version_info<(3,14): raise RuntimeError('Hero qualification requires Python 3.14+')
     directory=Path(directory).resolve()
