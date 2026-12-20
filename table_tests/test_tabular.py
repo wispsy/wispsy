@@ -36,7 +36,7 @@ class TabularReferenceTests(unittest.TestCase):
 
     def test_bounded_linear_definition_and_validation(self):
         pipeline = normalization_pipeline(2)
-        self.assertEqual(pipeline.steps[1].arguments["text"].step, "normalize-0")
+        self.assertEqual(pipeline.steps[1].arguments["text"].step_id, "normalize-0")
         for count in (0, 65, True):
             with self.assertRaises(ValueError):
                 normalization_pipeline(count)

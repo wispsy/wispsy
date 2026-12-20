@@ -25,7 +25,7 @@ def qualify(artifact: Path, profile: str) -> None:
         run(str(python), "-I", "-c",
             "import importlib.util, wispsy.reference; "
             "assert importlib.util.find_spec('hidden_moves') is None; "
-            "assert importlib.util.find_spec('func_seq') is None", cwd=outside)
+            "assert importlib.util.find_spec('function_sequence') is None", cwd=outside)
         run(str(python), "-I", "-m", "unittest", "discover", "-s", str(ROOT / "tests"), "-v", cwd=outside)
         if profile in ("workflow", "sequence", "composition"):
             extras = "sequence,table,scripting,terminal" if profile == "composition" else "workflow,scripting" if profile == "workflow" else profile
@@ -44,7 +44,7 @@ def qualify(artifact: Path, profile: str) -> None:
         run("uv", "pip", "check", "--python", str(python), cwd=outside)
         receipt = '''import importlib.metadata as m, json, platform
 items = []
-for name in ("wispsy", "hidden-moves", "moveset", "scriptty", "func-seq", "carets", "headless-spreadsheets", "expose-interface", "click"):
+for name in ("wispsy", "hidden-moves", "function-sequence", "carets", "headless-spreadsheets", "expose-interface"):
     try: distribution = m.distribution(name)
     except m.PackageNotFoundError: continue
     direct = distribution.read_text("direct_url.json")

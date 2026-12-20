@@ -1,0 +1,17 @@
+{
+  "schema": "cohesion-application-sources/2",
+  "sources": {},
+  "packages": {
+    "hypnosis": "0.2.1",
+    "carets": "0.2.0",
+    "expose-interface": "0.1.0",
+    "hidden-moves": "0.2.0",
+    "hidden-moves-workspace": "0.2.0",
+    "parse-md": "0.1.0",
+    "backpack-store": "0.2.0",
+    "headless-spreadsheets": "0.1.1",
+    "thoughtform": "0.1.0a1",
+    "thoughtformula": "0.3.1",
+    "function-sequence": "0.2.0"
+  }
+}

@@ -1,6 +1,6 @@
 [project]
 name = "wispsy"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "Executable references for explicit Python capability composition."
 keywords = ["python-ecosystem", "reference-implementations"]
 readme = "README.md"
@@ -11,22 +11,22 @@ authors = [{ name = "ellainng" }]
 dependencies = []
 
 [project.optional-dependencies]
-application = ["hypnosis[application,models]==0.1.0a1 ; python_version >= '3.14'"]
-workflow = ["hidden-moves==0.1.1"]
+application = ["hypnosis[application,models]==0.2.1 ; python_version >= '3.14'"]
+workflow = ["hidden-moves[composition]>=0.2.0,<0.3"]
 sequence = [
-    "hidden-moves==0.1.1",
-    "func-seq==0.1.0 ; python_version >= '3.14'",
+    "hidden-moves[composition]>=0.2.0,<0.3",
+    "function-sequence>=0.2.0,<0.3 ; python_version >= '3.14'",
 ]
 table = [
-    "moveset==0.1.0",
+    "hidden-moves[composition]>=0.2.0,<0.3",
     "headless-spreadsheets==0.1.1 ; python_version >= '3.14'",
 ]
-scripting = ["scriptty[cli]==0.1.0"]
-terminal = ["scriptty[terminal]==0.1.0 ; python_version >= '3.14'"]
+scripting = ["function-sequence[cli]>=0.2.0,<0.3", "hidden-moves[composition]>=0.2.0,<0.3"]
+terminal = ["function-sequence[terminal]>=0.2.0,<0.3 ; python_version >= '3.14'", "hidden-moves[composition]>=0.2.0,<0.3 ; python_version >= '3.14'"]
 
 family = [
-    "hypnosis[models]==0.1.0a1 ; python_version >= '3.14'",
-    "paracosm==0.1.0a1 ; python_version >= '3.14'",
+    "hypnosis[models]==0.2.1 ; python_version >= '3.14'",
+    "paracosm==0.1.0a2 ; python_version >= '3.14'",
     "compose-application==0.1.0a1 ; python_version >= '3.14'",
 ]
 

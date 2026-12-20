@@ -1,4 +1,4 @@
-"""Optional Python 3.14+ lifecycle reference using the public func_seq API."""
+"""Optional Python 3.14+ lifecycle reference using the public Function Sequence API."""
 
 import sys
 
@@ -8,7 +8,7 @@ if sys.version_info < (3, 14):
 import argparse
 import json
 
-from func_seq import Script, ScriptError
+from function_sequence import Script, ScriptError
 from hidden_moves.adapters import CapabilityCatalog
 
 from .integration import SELECTED_NAMES, build_catalog
